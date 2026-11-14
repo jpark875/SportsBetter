@@ -76,3 +76,5 @@ date,sport,event,pick,line,side,sim_prob,actual,outcome,notes
 2026-11-14,nba,DET@MIA,DET moneyline,,win,0.64,,pending,sim 117-113
 2026-11-14,nba,CHI@MIN,MIN moneyline,,win,0.88,,pending,sim 125-111
 2026-11-14,nba,DAL@CLE,CLE moneyline,,win,0.59,,pending,sim 118-115
+2026-11-14,nba,DAL@CLE,Cooper Flagg Points,22.5,more,0.62,,pending,demon line
+2026-11-14,nba,DAL@CLE,Cooper Flagg Rebs+Asts,11.5,more,0.64,,pending,demon line; sim exp 13.4
