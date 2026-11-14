@@ -1,0 +1,78 @@
+date,sport,event,pick,line,side,sim_prob,actual,outcome,notes
+2026-10-27,tennis,Eala match,Eala Fantasy Score,17,more,0.50,~21,hit,won 4-6 6-2 6-0
+2026-10-27,tennis,Vienna doubles R1,Arevalo/Pavic Total Games,22,less,0.67,,unknown,lost R1 to Cerundolo/Etcheverry; score not found
+2026-10-28,nba,IND@PHI,Tyrese Maxey Points,24.5,more,0.54,27,hit,
+2026-10-28,nba,Suns game,Kevin Durant Points,26.5,less,0.57,18,hit,
+2026-10-28,nba,Wolves game,Jaden McDaniels Rebounds,3.5,more,0.74,7,hit,rebound total from one source
+2026-10-28,nba,Wolves game,Jaden McDaniels Pts+Rebs,19.5,more,0.60,26,hit,19 pts plus 7 reb
+2026-10-28,nba,Wizards game,Kyshawn George Points,12.5,more,0.53,8,miss,
+2026-10-28,nba,IND@PHI,Pascal Siakam Rebounds,6.5,more,0.56,,unknown,
+2026-10-28,nba,Raptors game,Scottie Barnes Assists,4.5,more,0.62,4,miss,28/6/4
+2026-10-28,nba,IND@PHI,PHI moneyline,,win,0.60,PHI 114-109,hit,sim win prob approx
+2026-10-29,tennis,Shnaider match,Shnaider Fantasy Score,16,less,0.567,~12,hit,lost 2-6 7-6 6-4
+2026-10-29,tennis,Bassols Ribera match,Bassols Ribera Total Games Won,10,more,0.678,8,miss,
+2026-10-29,tennis,Bassols Ribera match,Bassols Ribera Total Games Won,10.5,more,0.676,8,miss,same match as line above (correlated)
+2026-10-29,tennis,Charaeva match,Charaeva Fantasy Score,18,less,0.671,~20,miss,won 6-4 6-4
+2026-10-29,tennis,Alcaraz vs Paul,Match Total Games,18.5,more,0.76,23,hit,6-4 7-6
+2026-10-29,tennis,Alcaraz vs Paul,Match Total Games,19,more,0.67,23,hit,same match (correlated)
+2026-10-29,tennis,Alcaraz vs Paul,Tommy Paul games won,10.5,less,0.54,10,hit,asked if Paul wins 11+; sim 46% yes
+2026-10-31,nba,Spurs game,Victor Wembanyama Points,18.5,more,0.74,43,hit,discounted line
+2026-10-31,nba,Bulls game,Matas Boozer Rebs+Asts,13.5,more,0.64,12,miss,9 reb + 3 ast
+2026-10-31,nba,Grizzlies game,Jock Landale Rebounds,5,more,0.385,0,miss,sim favored LESS; left early with hip pointer
+2026-10-31,nba,Jazz game,Ace Bailey Rebounds,6,more,0.58,7,hit,
+2026-11-07,nba,Nuggets game,Nikola Jokic Assists,8.5,more,0.54,8,miss,
+2026-11-07,nba,Knicks game,Jalen Brunson 3PM,2.5,more,0.56,3,hit,3-of-7
+2026-11-07,nba,Spurs game,Victor Wembanyama Points,26.5,more,0.55,29,hit,
+2026-11-07,nba,Warriors game,Stephen Curry Points,26.5,more,0.58,41,hit,OT
+2026-11-07,nba,Pacers game,Andrew Nembhard Points,14.5,more,0.62,,unknown,
+2026-11-08,nba,PHI@CHI,PHI moneyline,,win,0.78,PHI 127-121,hit,ML parlay leg
+2026-11-08,nba,UTA@MIN,MIN moneyline,,win,0.865,MIN won,hit,ML parlay leg
+2026-11-08,nba,BOS@MIL,BOS moneyline,,win,0.865,BOS 117-97,hit,ML parlay leg
+2026-11-08,nba,MIA@SAC,MIA moneyline,,win,0.79,MIA 114-108,hit,ML parlay leg
+2026-11-08,nba,4-leg ML parlay,All four win,,yes,0.46,4/4,hit,parlay (not counted in leg stats)
+2026-11-08,nba,Celtics game,Jayson Tatum 25+ pts & 6+ reb,,yes,0.38,21/4/6,miss,
+2026-11-09,tennis,Stockholm,Michelsen moneyline,,win,0.73,won,hit,reached QF
+2026-11-09,tennis,Stockholm,Norrie moneyline,,win,0.68,,unknown,
+2026-11-09,tennis,Stockholm doubles,Jebens/Seggerman moneyline,,win,0.68,,unknown,
+2026-11-10,nba,MIL@NYK,Jalen Brunson Points,24.5,more,0.585,23,miss,
+2026-11-10,nba,MIL@NYK,Karl-Anthony Towns Double-Double,0.5,more,0.66,21/16,hit,NYK 117-85
+2026-11-10,nba,OKC@POR,Shai Gilgeous-Alexander Points,28.5,more,0.58,26,miss,
+2026-11-10,nba,OKC@POR,OKC moneyline,,win,0.58,POR 123-103,miss,
+2026-11-10,nba,LAC@PHX,Devin Booker 3PM,1.5,more,0.60,~2,hit,17 pts; three count from one source
+2026-11-10,nba,BOS@PHI,PHI moneyline,,win,0.525,BOS 123-101,miss,
+2026-11-10,nba,BOS@PHI,Tyrese Maxey 20+ pts,,yes,0.66,24,hit,SGP leg
+2026-11-10,nba,BOS@PHI,LeBron James 10+ pts,,yes,0.81,11,hit,SGP leg
+2026-11-10,nba,BOS@PHI,Jayson Tatum Assists,5.5,more,0.56,4,miss,21/6/4
+2026-11-10,nba,BOS@PHI,Jaylen Brown Pts+Rebs+Asts,32.5,more,0.33,,unknown,sim favored LESS
+2026-11-10,nba,Clippers game,Paul George Pts+Rebs+Asts,24.5,more,0.54,42,hit,36/5/1
+2026-11-10,nba,Bucks game,Giannis Antetokounmpo 25+ pts,,yes,0.62,30,hit,SGP leg
+2026-11-10,nba,UTA@MIA,Davion Mitchell 6+ ast,,yes,0.73,8,hit,single source
+2026-11-10,nba,UTA@MIA,MIA moneyline,,win,0.80,MIA 115-109,hit,
+2026-11-10,nba,4-leg SGP,Giannis/Mitchell/Maxey/LeBron all hit,,yes,0.25,4/4,hit,parlay (not counted in leg stats); sim prob approx
+2026-11-10,nba,Kings game,Domantas Sabonis 12+ reb,,yes,0.51,,unknown,
+2026-11-11,nba,BOS@TOR,BOS moneyline,,win,0.727,,unknown,ML parlay leg
+2026-11-11,nba,LAL@MIL,LAL moneyline,,win,0.873,,unknown,ML parlay leg
+2026-11-11,nba,SAS@CHI,SAS moneyline,,win,0.913,,unknown,ML parlay leg
+2026-11-11,nba,CLE@NYK,NYK +5.5,,cover,0.74,,unknown,ML parlay leg
+2026-11-12,nba,DAL@MIN,MIN moneyline,,win,0.67,MIN 133-94,hit,
+2026-11-12,nba,DAL@MIN,Cooper Flagg Pts+Rebs+Asts,37.5,less,0.61,22,hit,12/7/3; revised to ~50% after user feedback
+2026-11-12,nba,DAL@MIN,Kyrie Irving Points,24.5,less,0.66,10,hit,
+2026-11-12,nba,DAL@MIN,Ayo Dosunmu Pts+Rebs+Asts,29.5,less,0.73,,unknown,
+2026-11-12,nba,DAL@MIN,Jaden McDaniels Rebounds,4.5,more,0.60,,unknown,
+2026-11-12,nba,DAL@MIN,Rudy Gobert 10+ reb,,yes,0.66,,unknown,
+2026-11-12,nba,DET@WAS,DET moneyline,,win,0.80,DET 144-140 2OT,hit,
+2026-11-12,nba,DET@WAS,Ausar Thompson Rebounds,6.5,more,0.54,triple-double,hit,
+2026-11-12,nba,DET@WAS,Anthony Davis Points,15.5,more,0.70,,unknown,
+2026-11-12,nba,TOR@PHI,PHI moneyline,,win,0.68,,unknown,
+2026-11-12,nba,TOR@PHI,Tyrese Maxey 25+ pts,,yes,0.70,,unknown,
+2026-11-12,nba,CHA@PHX,PHX moneyline,,win,0.70,,unknown,
+2026-11-12,nba,CHA@PHX,Devin Booker Points,19.5,more,0.70,,unknown,
+2026-11-12,nba,CHA@PHX,Khaman Maluach Pts+Rebs+Asts,13.5,more,0.56,,unknown,
+2026-11-12,nfl,WAS@NYG,J.J. McCarthy Pass Attempts,0.5,more,0.99,,unknown,
+2026-11-14,nba,CHI@MIN,Ayo Dosunmu Points,14.5,more,0.71,,pending,
+2026-11-14,nba,DET@MIA,Cade Cunningham Assists,6.5,more,0.62,,pending,
+2026-11-14,nba,DAL@CLE,Cooper Flagg Points,19.5,more,0.76,,pending,sim exp 25.8
+2026-11-14,nba,DET@MIA,Giannis Antetokounmpo Points,29.5,less,0.57,,pending,revised after Detroit history check
+2026-11-14,nba,DET@MIA,DET moneyline,,win,0.64,,pending,sim 117-113
+2026-11-14,nba,CHI@MIN,MIN moneyline,,win,0.88,,pending,sim 125-111
+2026-11-14,nba,DAL@CLE,CLE moneyline,,win,0.59,,pending,sim 118-115
