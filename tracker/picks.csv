@@ -78,3 +78,6 @@ date,sport,event,pick,line,side,sim_prob,actual,outcome,notes
 2026-11-14,nba,DAL@CLE,CLE moneyline,,win,0.59,,pending,sim 118-115
 2026-11-14,nba,DAL@CLE,Cooper Flagg Points,22.5,more,0.62,,pending,demon line
 2026-11-14,nba,DAL@CLE,Cooper Flagg Rebs+Asts,11.5,more,0.64,,pending,demon line; sim exp 13.4
+2026-11-15,nfl,PIT@CIN,Joe Burrow Passing Yards,0.5,more,0.999,,pending,discounted line; play-by-play sim exp 305
+2026-11-15,nfl,SF@DAL,Christian McCaffrey Rush Attempts,13.5,more,0.586,,pending,0.9x; sim exp 14.7 carries
+2026-11-15,nfl,NE@DET,Jahmyr Gibbs Rushing Yards,79.5,more,0.611,,pending,0.8x; sim exp 94 (median 91)
